@@ -1,3 +1,3 @@
 # apnacollege-demo
 This is my first git Repository.
-Author - Argha Dhang
+Author - Argha (Apna College)
